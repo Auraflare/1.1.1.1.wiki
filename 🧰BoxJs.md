@@ -19,7 +19,7 @@
 
 # 订阅链接
   * 方法一: 🆕点击一键订阅(推荐，安装BoxJs后点击)
-    * [ iRingo](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FVirgilClyne%2FCloudflare%2Fblob%2Fmain%2Fbox%2FCloudflare.boxjs.json%3Fraw%3Dtrue "☁️ Cloudflare")
+    * [☁️ Cloudflare](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FVirgilClyne%2FCloudflare%2Fblob%2Fmain%2Fbox%2FCloudflare.boxjs.json%3Fraw%3Dtrue "☁️ Cloudflare")
   * 方法二: 复制粘贴导入(传统，安装BoxJs后导入)
     * 浏览器访问[BoxJs.com](http://boxjs.com)，在[`订阅`](http://boxjs.com/#/sub)页面点击`+`复制粘贴添加本项目订阅链接
     * [Cloudflare.boxjs.json](../blob/main/box/Cloudflare.boxjs.json?raw=true "☁️ Cloudflare")
