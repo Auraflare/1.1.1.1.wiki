@@ -10,12 +10,11 @@
   * 通知(有，但不是完全有，有来自Cloudflare的错误和信息通知)
   * BoxJs集成
   * 持久化储存(有，但不是完全有，没有做反写功能)
+  * 并行处理优化
+  * todo
+    * web面板(暂不开工)
 
-## todo
-  * 并行处理优化(阶段性完工，除非有更好的方法)
-  * web面板(暂不开工)
-
-## 使用方式
+## 使用说明
 ### 配合`BoxJs`及订阅使用
   * 安装`BoxJs`插件:
     * 安装方法及下载链接详见: [🧰BoxJs](../../wiki/🧰BoxJs)
@@ -78,3 +77,7 @@
     * [Cloudflare.beta.boxjs.json](../blob/main/box/Cloudflare.beta.boxjs.json?raw=true "☁️ Cloudflare β")
   * Surge:
     * [Cloudflare.DNS.beta.sgmodule](../blob/main/sgmodule/Cloudflare.DNS.beta.sgmodule?raw=true "☁️ Cloudflare DNS")
+
+## 更新日志
+### 🆕V2版
+  * v2.0.0
