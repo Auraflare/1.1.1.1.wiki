@@ -60,21 +60,21 @@
 ## 安装链接
 ### 正式版
   * BoxJs:
-    * [Cloudflare.boxjs.json](./box/Cloudflare.boxjs.json?raw=true "☁️ Cloudflare")
+    * [Cloudflare.boxjs.json](../blob/main/box/Cloudflare.boxjs.json?raw=true "☁️ Cloudflare")
     * 安装方法及下载链接详见: [🧰BoxJs](../../wiki/🧰BoxJs)
   * Loon:
-    * [Cloudflare.DNS.plugin](./plugins/Cloudflare.DNS.plugin?raw=true "☁️ Cloudflare DNS")
+    * [Cloudflare.DNS.plugin](../blob/main/plugins/Cloudflare.DNS.plugin?raw=true "☁️ Cloudflare DNS")
   * Quantumult X:
-    * 下载脚本[Cloudflare.DNS.js](./js/Cloudflare.DNS.js?raw=true "☁️ Cloudflare DNS")并保存至`Quantumult X`的`Scripts`文件夹下
+    * 下载脚本[Cloudflare.DNS.js](../blob/main/js/Cloudflare.DNS.js?raw=true "☁️ Cloudflare DNS")并保存至`Quantumult X`的`Scripts`文件夹下
       * 修改配置文件，在`[task_local]`段添加如下内容：
       ```
       event-network https://github.com/VirgilClyne/Cloudflare/blob/main/js/Cloudflare.DNS.js?raw=true, tag=Cloudflare DNS, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cloudflare.png, enabled=true
       */10 * * * * https://github.com/VirgilClyne/Cloudflare/blob/main/js/Cloudflare.DNS.js?raw=true, tag=Cloudflare DNS, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cloudflare.png, enabled=true
       ```
   * Surge:
-    * [Cloudflare.DNS.sgmodule](./sgmodule/Cloudflare.DNS.sgmodule?raw=true "☁️ Cloudflare DNS")
+    * [Cloudflare.DNS.sgmodule](../blob/main/sgmodule/Cloudflare.DNS.sgmodule?raw=true "☁️ Cloudflare DNS")
 ### 🧪测试版
   * BoxJs:
-    * [Cloudflare.beta.boxjs.json](./box/Cloudflare.beta.boxjs.json?raw=true "☁️ Cloudflare β")
+    * [Cloudflare.beta.boxjs.json](../blob/main/box/Cloudflare.beta.boxjs.json?raw=true "☁️ Cloudflare β")
   * Surge:
-    * [Cloudflare.DNS.beta.sgmodule](./sgmodule/Cloudflare.DNS.beta.sgmodule?raw=true "☁️ Cloudflare DNS")
+    * [Cloudflare.DNS.beta.sgmodule](../blob/main/sgmodule/Cloudflare.DNS.beta.sgmodule?raw=true "☁️ Cloudflare DNS")
