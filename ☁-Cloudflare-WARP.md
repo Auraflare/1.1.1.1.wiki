@@ -69,28 +69,9 @@
       7. 查看执行结果(`通知`或`日志`) 
       * 注：保持模块开启情况下，可正常打开`1.1.1.1`APP并使用APP的其他功能如账户信息，流量查看，邀请等功能，单`1.1.1.1`APP因密钥对不符，自身的VPN功能将无法使用。
 
-
-## Surge配置文件示例
-  * 客户端私钥：private-key，由Wireguard客户端生成
-  * 节点公钥：public-key，Cloudflare WARP的公钥始终为`bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=`
-  * 可用IP：endpoint，目前Surge仅支持单节点(peer)，所以需要选择一个可用IP，详见[可用IP](#可用IP)
-```
-[Proxy]
-WARP = wireguard, section-name = Cloudflare
-
-[Group]
-你的策略组 = 节点1, 节点2, 节点3, WARP
-
-[WireGuard Cloudflare]
-private-key = 客户端私钥
-self-ip = 172.16.0.254
-dns-server = 1.1.1.1
-mtu = 1280
-peer = (public-key = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=, allowed-ips = 0.0.0.0/0, endpoint = 可用IP:2408)
-```
-
 ## 可用IP
   * host主机名均为: `engage.cloudflareclient.com:2408`
+  * 注意，不要将endpoint直接设置为此主机名
 
 ### Personal & WARP
 | 162.159.192.0 | [2606:4700:d0::a29f:c000] |
@@ -134,25 +115,11 @@ peer = (public-key = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=, allowed-ips =
 ### 正式版
   * BoxJs:
     * [Cloudflare.boxjs.json](../blob/main/box/Cloudflare.boxjs.json?raw=true "☁️ Cloudflare")
-    * 安装方法及下载链接详见: [🧰BoxJs](../../wiki/🧰BoxJs)
-  * Surge:
-    * [Cloudflare.1.1.1.1.sgmodule](../blob/main/sgmodule/Cloudflare.1.1.1.1.sgmodule?raw=true "☁️ 1.1.1.1 by Cloudflare with WARP 客户端配置管理")
-    * 此模块功能:
-      * 可查询1.1.1.1 APP的配置信息,其他增删改功能请用上方BoxJs订阅或APP客户端
-        * 安装模块后，重新打开一次1.1.1.1的APP，即可在通知中看到配置信息，在Surge的日志中也会输出完整配置文件内容
-      * 配合BoxJs或Surge Argument参数可重写并锁定密钥为`自定义密钥`
-        * 安装模块后，打开`1.1.1.1`APP，执行`重置加密密钥`操作(iOS客户端位于:选项-`高级`-`连接选项`-`重置加密密钥`)，即可在通知中看到密钥重置信息
+    * 安装方法及下载链接详见: [🧰BoxJs](./🧰BoxJs)
 
 ### 🧪测试版
   * BoxJs:
     * [Cloudflare.beta.boxjs.json](../blob/main/box/Cloudflare.beta.boxjs.json?raw=true "☁️ Cloudflare β")
-  * Surge:
-    * [Cloudflare.1.1.1.1.beta.sgmodule](../blob/main/sgmodule/Cloudflare.1.1.1.1.beta.sgmodule?raw=true "☁️ 1.1.1.1 by Cloudflare with WARP 客户端配置管理")
-    * 此模块功能:
-      * 可查询1.1.1.1 APP的配置信息,其他增删改功能请用上方BoxJs订阅或APP客户端
-        * 安装模块后，重新打开一次1.1.1.1的APP，即可在通知中看到配置信息，在Surge的日志中也会输出完整配置文件内容
-      * 配合BoxJs或Surge Argument参数可重写并锁定密钥为`自定义密钥`
-        * 安装模块后，打开`1.1.1.1`APP，执行`重置加密密钥`操作(iOS客户端位于:选项-`高级`-`连接选项`-`重置加密密钥`)，即可在通知中看到密钥重置信息
 
 ## 更新日志
 ### 🆕V2版
