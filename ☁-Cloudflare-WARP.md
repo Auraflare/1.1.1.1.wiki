@@ -114,8 +114,8 @@
 ## 安装链接
 ### 正式版
   * BoxJs:
-    * [Cloudflare.boxjs.json](../blob/main/box/Cloudflare.boxjs.json?raw=true "☁️ Cloudflare")
     * 安装方法及下载链接详见: [🧰BoxJs](./🧰BoxJs)
+    * [Cloudflare.boxjs.json](../blob/main/box/Cloudflare.boxjs.json?raw=true "☁️ Cloudflare")
 
 ### 🧪测试版
   * BoxJs:
