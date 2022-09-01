@@ -59,8 +59,8 @@
 ## 安装链接
 ### 正式版
   * BoxJs:
+    * 安装方法及下载链接详见: [🧰BoxJs](./wiki/🧰BoxJs)
     * [Cloudflare.boxjs.json](../blob/main/box/Cloudflare.boxjs.json?raw=true "☁️ Cloudflare")
-    * 安装方法及下载链接详见: [🧰BoxJs](../../wiki/🧰BoxJs)
   * Loon:
     * [Cloudflare.DNS.plugin](../blob/main/plugins/Cloudflare.DNS.plugin?raw=true "☁️ Cloudflare DNS")
   * Quantumult X:
