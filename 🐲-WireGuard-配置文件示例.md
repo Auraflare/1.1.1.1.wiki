@@ -4,7 +4,7 @@
   * 客户端私钥: private-key，由Wireguard客户端生成
   * 节点公钥: public-key，Cloudflare WARP的公钥始终为`bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=`
   * 可用IP: endpoint，~~目前Surge仅支持单节点(peer)，所以需要选择一个可用IP，详见[可用IP](#可用IP)~~，可以直接使用`engage.nanocat.me:2408`，此地址已配置解析为所有可用IP
-  * 客户端 IPv6 地址: self-ip-v6，隧道内使用 IPv6，x为随机ipv6地址
+  * 客户端 IPv6 地址: self-ip-v6，隧道内使用 IPv6，x为随机ipv6地址（需要iOS 5.20.0 (2452) 或 macOS Version 4.8.1-1809 及以上版本）
 ```
 [Proxy]
 WARP = wireguard, section-name = Cloudflare
