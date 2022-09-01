@@ -7,7 +7,7 @@
   * 客户端 IPv6 地址: self-ip-v6，隧道内使用 IPv6，x为随机ipv6地址（此配置需要`iOS 5.20.0 (2452)` 或 `macOS Version 4.8.1-1809` 及以上版本）
 ```
 [Proxy]
-WARP = wireguard, section-name = Cloudflare
+☁WARP = wireguard, section-name = Cloudflare, test-url=http://1.1.1.1/generate_204
 
 [Group]
 你的策略组 = 节点1, 节点2, 节点3, WARP
