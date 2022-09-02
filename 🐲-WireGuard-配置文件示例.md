@@ -22,7 +22,7 @@
 private-key = 客户端私钥
 self-ip = 172.16.0.2
 self-ip-v6 = 2606:4700:110:xxxx:xxxx:xxxx:xxxx:xxxx
-dns-server = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001
+dns-server = 162.159.36.1, 2606:4700:4700::1111
 mtu = 1400
 peer = (public-key = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=, allowed-ips = "0.0.0.0/0, ::/0", endpoint = engage.nanocat.me:2408, keepalive = 45)
 ```
