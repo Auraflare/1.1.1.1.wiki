@@ -15,6 +15,8 @@
     * x为配置下发的唯一ipv6地址，此地址与`客户端密钥`对应，随意填写则隧道内IPv6不可用！
   * mtu: 最大传输单元，默认值1280
     * ~~如需为隧道启用IPv6，此值应设为1400 （[来源](https://community.nssurge.com/d/1198-wireguard-ipv6warp-ipv6/2)）~~
+    * 如您确认配置正确，但测试显示IPv4联通，IPv6不通，可尝试设置mtu为`1280`, `1380`, `1390`, `1400`, `1420`
+    * 国内设置区间为`1280`-`1480`，在此区间，数值越大，性能越好
 ```
 [Proxy]
 ☁WARP = wireguard, section-name = Cloudflare, test-url=http://1.1.1.1/generate_204
