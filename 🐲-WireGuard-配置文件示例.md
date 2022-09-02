@@ -1,6 +1,7 @@
 
 ## Surge
   * 详细说明: https://manual.nssurge.com/policy/wireguard.html
+  * test-url: WARP节点检测请使用`http://1.1.1.1/generate_204`
   * private-key: 客户端私钥，由Wireguard客户端生成（注：与下面的`节点公钥`不是同一对儿！）
   * public-key: 节点公钥，`Cloudflare WARP`的公钥始终为`bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=`
   * endpoint: 端点，
