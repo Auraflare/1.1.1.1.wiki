@@ -1,3 +1,7 @@
+```
+⚠️注意：此脚本已停止供应，请移步[☁ 1.1.1.1 by Cloudflare with WARP](./☁-1.1.1.1-by-Cloudflare-with-WARP)查看新脚本
+```
+
 ## 简介
   * Cloudflare WARP 注册管理及转换WireGuard配置
 
