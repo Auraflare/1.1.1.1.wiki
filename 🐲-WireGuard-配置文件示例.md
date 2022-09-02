@@ -13,7 +13,8 @@
   * self-ip-v6: 客户端 IPv6 地址，隧道内使用 IPv6
     * 此配置需要`iOS 5.20.0 (2452)` 或 `macOS Version 4.8.1-1809` 及以上版本
     * x为配置下发的唯一ipv6地址，此地址与`客户端密钥`对应，随意填写则隧道内IPv6不可用！
-  * mtu: 最大传输单元，默认值1280，如需为隧道启用IPv6，此值应设为1400 （[来源](https://community.nssurge.com/d/1198-wireguard-ipv6warp-ipv6/2)）
+  * mtu: 最大传输单元，默认值1280
+    * ~~如需为隧道启用IPv6，此值应设为1400 （[来源](https://community.nssurge.com/d/1198-wireguard-ipv6warp-ipv6/2)）~~
 ```
 [Proxy]
 ☁WARP = wireguard, section-name = Cloudflare, test-url=http://1.1.1.1/generate_204
@@ -26,6 +27,6 @@ private-key = 客户端私钥
 self-ip = 172.16.0.2
 self-ip-v6 = 2606:4700:110:xxxx:xxxx:xxxx:xxxx:xxxx
 dns-server = 162.159.36.1, 2606:4700:4700::1111
-mtu = 1400
+mtu = 1280
 peer = (public-key = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=, allowed-ips = "0.0.0.0/0, ::/0", endpoint = engage.nanocat.me:2408, keepalive = 45)
 ```
