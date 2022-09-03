@@ -27,8 +27,8 @@
 ## 使用说明
 ### 配合`BoxJs`及订阅使用
   * 安装`BoxJs`插件:
-    * 安装方法及下载链接详见: [🧰BoxJs](./🧰BoxJs)
-  * 在`应用`-`整点薯条`-`Cloudflare`中填写您的Cloudflare WARP信息
+    * 安装方法及下载链接详见: [🧰 BoxJs](./🧰-BoxJs)
+  * 在`应用`-`☁ Cloudflare`-[`☁ Cloudflare WARP`](http://boxjs.com/#/app/Cloudflare.WARP)-中填写您的`Cloudflare WARP`信息
       1. BoxJs要先填写Loon\quanX\Surge的`HTTP-API`地址,不然看不到日志输出
       * BoxJs的`HTTP-API`填写位置位于左上角`菜单键`内，或底端标签栏`应用`-`内置应用`-`偏好设置`-`应用设置`内
       * iOS版Surge的`HTTP-API`设置项位于`首页`-`更多设置`-`HTTP API & Web控制器`
