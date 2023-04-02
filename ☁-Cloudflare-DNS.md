@@ -17,7 +17,7 @@
 ## 使用说明
 ### 配合`BoxJs`及订阅使用
   * 安装`BoxJs`插件:
-    * 安装方法及下载链接详见: [🧰 BoxJs](./wiki/🧰-BoxJs)
+    * 安装方法及下载链接详见: [🧰 BoxJs](./🧰-BoxJs)
   * 在`应用`-`☁ Cloudflare`-[`☁ Cloudflare DNS`](http://boxjs.com/#/app/Cloudflare.DNS)-中填写您托管在Cloudflare的DNS信息
     * 验证方式: 
       * API 令牌: 在[我的个人资料的'API 令牌'页面](https://dash.cloudflare.com/profile/api-tokens "API 令牌 | Cloudflare")的`API 令牌`生成，注意生成的令牌要有需管理区域的`DNS编辑`权限(推荐使用预设的`编辑区域 DNS`模版)
@@ -59,7 +59,7 @@
 ## 安装链接
 ### 正式版
   * BoxJs:
-    * 安装方法及下载链接详见: [🧰 BoxJs](./wiki/🧰-BoxJs)
+    * 安装方法及下载链接详见: [🧰 BoxJs](./🧰-BoxJs)
     * [Cloudflare.boxjs.json](../blob/main/box/Cloudflare.boxjs.json?raw=true "☁️ Cloudflare")
   * Loon:
     * [Cloudflare.DNS.plugin](../blob/main/plugins/Cloudflare.DNS.plugin?raw=true "☁️ Cloudflare DNS")
