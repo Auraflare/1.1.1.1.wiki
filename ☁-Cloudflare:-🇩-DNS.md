@@ -74,10 +74,14 @@
     * [Cloudflare.DNS.sgmodule](../blob/main/sgmodule/Cloudflare.DNS.sgmodule?raw=true "☁️ Cloudflare DNS")
 ### 🧪测试版
   * BoxJs:
-    * [Cloudflare.beta.boxjs.json](../blob/main/box/Cloudflare.beta.boxjs.json?raw=true "☁️ Cloudflare β")
+    * [Cloudflare.beta.boxjs.json](../raw/beta/box/Cloudflare.beta.boxjs.json "☁️ Cloudflare β")
   * Surge:
-    * [Cloudflare.DNS.beta.sgmodule](../blob/main/sgmodule/Cloudflare.DNS.beta.sgmodule?raw=true "☁️ Cloudflare DNS")
+    * [Cloudflare.DNS.beta.sgmodule](../raw/beta/modules/Cloudflare.DNS.beta.sgmodule "☁️ Cloudflare: 🇩 DNS")
 
 ## 更新日志
+
 ### 🆕V2版
-  * v2.0.0
+  * v2.1.0
+    * 重构代码，统一格式，优化运行
+
+  * v2.0.x
