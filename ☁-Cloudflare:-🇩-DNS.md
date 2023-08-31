@@ -60,7 +60,9 @@
   * Loon:
     * [Cloudflare.DNS.plugin](../raw/main/modules/Cloudflare.DNS.plugine "☁️ Cloudflare: 🇩 DNS")
   * Quantumult X:
-    * 下载脚本[Cloudflare.DNS.js](../raw/main/js/Cloudflare.DNS.js "☁️ Cloudflare: 🇩 DNS")并保存至`Quantumult X`的`Scripts`文件夹下
+    * 方法 1: `任务`仓库（Task Gallery）订阅链接: [Cloudflare.Gallery.json](../raw/main/database/Cloudflare.Gallery.json "☁️ Cloudflare")
+      * 包含"自定义节点测试选项"
+    * 方法 2: 下载脚本[Cloudflare.DNS.js](../raw/main/js/Cloudflare.DNS.js "☁️ Cloudflare: 🇩 DNS")并保存至`Quantumult X`的`Scripts`文件夹下
       * 修改配置文件，在`[task_local]`段添加如下内容：
       ```
       event-network https://github.com/VirgilClyne/Cloudflare/raw/main/js/Cloudflare.DNS.js, tag=Cloudflare: 🇩 DNS, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cloudflare.png, enabled=true
