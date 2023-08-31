@@ -1,9 +1,6 @@
 ## 简介
   * Cloudflare DNS记录管理及自动更新DDNS
 
-  * 注:
-    * 本插件使用[my-ip.io](https://www.my-ip.io/api)的api进行外部IP探测，请注意相关域名`api4.my-ip.io`和`api6.my-ip.io`的分流，以免获取到的是节点出口IP
-
 ## 功能列表
   * 自定义更新特定类型和内容记录
   * 自动更新未指定IP的A记录和AAAA记录
@@ -60,18 +57,17 @@
 ### 正式版
   * BoxJs:
     * 安装方法及下载链接详见: [🧰 BoxJs](./🧰-BoxJs)
-    * [Cloudflare.boxjs.json](../blob/main/box/Cloudflare.boxjs.json?raw=true "☁️ Cloudflare")
   * Loon:
-    * [Cloudflare.DNS.plugin](../blob/main/plugins/Cloudflare.DNS.plugin?raw=true "☁️ Cloudflare DNS")
+    * [Cloudflare.DNS.plugin](../raw/main/modules/Cloudflare.DNS.plugine "☁️ Cloudflare: 🇩 DNS")
   * Quantumult X:
-    * 下载脚本[Cloudflare.DNS.js](../blob/main/js/Cloudflare.DNS.js?raw=true "☁️ Cloudflare DNS")并保存至`Quantumult X`的`Scripts`文件夹下
+    * 下载脚本[Cloudflare.DNS.js](../raw/main/js/Cloudflare.DNS.js "☁️ Cloudflare: 🇩 DNS")并保存至`Quantumult X`的`Scripts`文件夹下
       * 修改配置文件，在`[task_local]`段添加如下内容：
       ```
-      event-network https://github.com/VirgilClyne/Cloudflare/blob/main/js/Cloudflare.DNS.js?raw=true, tag=Cloudflare DNS, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cloudflare.png, enabled=true
-      */10 * * * * https://github.com/VirgilClyne/Cloudflare/blob/main/js/Cloudflare.DNS.js?raw=true, tag=Cloudflare DNS, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cloudflare.png, enabled=true
+      event-network https://github.com/VirgilClyne/Cloudflare/raw/main/js/Cloudflare.DNS.js, tag=Cloudflare: 🇩 DNS, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cloudflare.png, enabled=true
+      */10 * * * * https://github.com/VirgilClyne/Cloudflare/raw/main/js/Cloudflare.DNS.js, tag=Cloudflare: 🇩 DNS, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cloudflare.png, enabled=true
       ```
   * Surge:
-    * [Cloudflare.DNS.sgmodule](../blob/main/sgmodule/Cloudflare.DNS.sgmodule?raw=true "☁️ Cloudflare DNS")
+    * [Cloudflare.DNS.sgmodule](../raw/main/modules/Cloudflare.DNS.sgmodule "☁️ Cloudflare: 🇩 DNS")
 ### 🧪测试版
   * BoxJs:
     * [Cloudflare.beta.boxjs.json](../raw/beta/box/Cloudflare.beta.boxjs.json "☁️ Cloudflare β")
@@ -81,6 +77,9 @@
 ## 更新日志
 
 ### 🆕V2版
+  * v2.2.0
+    * 新增外部 IP 服务商选择功能
+    * 默认外部 IP 服务商改为`ipw.cn`
   * v2.1.0
     * 重构代码，统一格式，优化运行
 
