@@ -53,7 +53,7 @@ Clash兼容性未知
 
 ### 🧪测试版
   * BoxJs:
-    * [Cloudflare.beta.boxjs.json](../raw/beta/box/Cloudflare.beta.boxjs.json "☁️ Cloudflare β")
+    * [Cloudflare.beta.boxjs.json](../raw/beta/BoxJs/Cloudflare.beta.boxjs.json "☁️ Cloudflare β")
   * Surge:
     * [Cloudflare.1.1.1.1.beta.sgmodule](../raw/beta/modules/Cloudflare.1.1.1.1.beta.sgmodule "☁️ 1.1.1.1 by Cloudflare with WARP 客户端配置管理")
     * 此模块功能:
