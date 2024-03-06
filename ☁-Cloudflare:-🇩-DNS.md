@@ -69,6 +69,7 @@
       */10 * * * * https://github.com/VirgilClyne/Cloudflare/raw/main/js/Cloudflare.DNS.js, tag=Cloudflare: 🇩 DNS, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cloudflare.png, enabled=true
       ```
   * Surge:
+    * 🆕点击一键安装(Surge): [Cloudflare.DNS.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.DNS.sgmodule "☁️ Cloudflare: 🇩 DNS")
     * [Cloudflare.DNS.sgmodule](../raw/main/modules/Cloudflare.DNS.sgmodule "☁️ Cloudflare: 🇩 DNS")
 ### 🧪测试版
   * BoxJs:
