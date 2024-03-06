@@ -50,7 +50,7 @@ Clash兼容性未知
     * 🆕点击一键安装(Surge): [Cloudflare.1.1.1.1.sgmodule](surge:///install-module?url=https%3A%2F%2Fgithub.com%2FVirgilClyne%2FCloudflare%2Fraw%2Fmain%2Fmodules%2FCloudflare.1.1.1.1.sgmodule "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
     * `模块`链接: [Cloudflare.1.1.1.1.sgmodule](../raw/main/modules/Cloudflare.1.1.1.1.sgmodule "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
   * Stash:
-    * 🆕点击一键安装: [Location.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/Cloudflare/raw/main/modules/Cloudflare.1.1.1.1.stoverride "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
+    * 🆕点击一键安装: [Cloudflare.1.1.1.1.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/Cloudflare/raw/main/modules/Cloudflare.1.1.1.1.stoverride "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
     * `覆写`链接: [Cloudflare.1.1.1.1.stoverride](../raw/main/modules/Cloudflare.1.1.1.1.stoverride "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
 
 ### 🧪测试版
