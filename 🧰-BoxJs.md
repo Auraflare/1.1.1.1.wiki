@@ -13,6 +13,7 @@
     * `重写`链接: [boxjs.rewrite.quanx.conf](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.quanx.conf "BoxJs")
   * Surge (Shadowrocket): 
     * 🆕点击一键安装(Shadowrocket): [boxjs.rewrite.surge.sgmodule](http://api.boxjs.app/shadowrocket-install "BoxJs")
+    * 🆕点击一键安装(Surge): [boxjs.rewrite.surge.sgmodule](https://api.boxjs.app/surge-install "🧰 BoxJs")
     * `模块`链接: [boxjs.rewrite.surge.sgmodule](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.surge.sgmodule "BoxJs")
   * Stash: 
    * `覆写`链接: [boxjs.rewrite.stash.stoverride](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.stash.stoverride "BoxJs")
