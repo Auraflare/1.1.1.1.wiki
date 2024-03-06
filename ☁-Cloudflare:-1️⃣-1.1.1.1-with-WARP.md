@@ -37,21 +37,21 @@ Clash兼容性未知
 ## 安装链接
 ### 🆕V3版
   * Loon:
-    * 🆕点击一键安装: [Cloudflare.1.1.1.1.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.1.1.1.1.plugin "☁ Cloudflare: 1️⃣ 1.1.1.1") 
-    * `插件`链接: [Cloudflare.1.1.1.1.plugin](../raw/main/modules/Cloudflare.1.1.1.1.plugin "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
+    * 🆕点击一键安装: [Cloudflare.1.1.1.1.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.1.1.1.1.plugin "☁️ Cloudflare: 1️⃣ 1.1.1.1") 
+    * `插件`链接: [Cloudflare.1.1.1.1.plugin](../raw/main/modules/Cloudflare.1.1.1.1.plugin "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
   * Quantumult X:
-    * 🆕点击一键安装: [Cloudflare.1.1.1.1.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FVirgilClyne%2FCloudflare%2Fraw%2Fmain%2Fmodules%2FCloudflare.1.1.1.1.snippet%2Ctag%3D%E2%98%81%EF%B8%8F%20Cloudflare%3A%201%EF%B8%8F%E2%83%A3%201.1.1.1%20%20with%20WARP%20%E5%AE%A2%E6%88%B7%E7%AB%AF%E9%85%8D%E7%BD%AE%E7%AE%A1%E7%90%86%22%5D%7D "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
-    * 🆕点击一键安装: [Cloudflare.Gallery.json](https://api.boxjs.app/quanx/ui?module=gallery&type=task&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FCloudflare%2Fmain%2Fdatabase%2FCloudflare.Gallery.json%22%0A%5D "☁ Cloudflare: 自定义节点测试选项 ")
-    * `重写`链接: [Cloudflare.1.1.1.1.snippet](../raw/modules/snippet/Cloudflare.1.1.1.1.snippet "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
-    * `任务`仓库（Task Gallery）订阅链接: [Cloudflare.Gallery.json](../raw/main/database/Cloudflare.Gallery.json "☁ Cloudflare")
+    * 🆕点击一键安装: [Cloudflare.1.1.1.1.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FVirgilClyne%2FCloudflare%2Fraw%2Fmain%2Fmodules%2FCloudflare.1.1.1.1.snippet%2Ctag%3D%E2%98%81%EF%B8%8F%20Cloudflare%3A%201%EF%B8%8F%E2%83%A3%201.1.1.1%20%20with%20WARP%20%E5%AE%A2%E6%88%B7%E7%AB%AF%E9%85%8D%E7%BD%AE%E7%AE%A1%E7%90%86%22%5D%7D "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
+    * 🆕点击一键安装: [Cloudflare.Gallery.json](https://api.boxjs.app/quanx/ui?module=gallery&type=task&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FCloudflare%2Fmain%2Fdatabase%2FCloudflare.Gallery.json%22%0A%5D "☁️ Cloudflare: 自定义节点测试选项 ")
+    * `重写`链接: [Cloudflare.1.1.1.1.snippet](../raw/modules/snippet/Cloudflare.1.1.1.1.snippet "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
+    * `任务`仓库（Task Gallery）订阅链接: [Cloudflare.Gallery.json](../raw/main/database/Cloudflare.Gallery.json "☁️ Cloudflare")
       * 包含"自定义节点测试选项"
   * Surge(Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [Cloudflare.1.1.1.1.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.1.1.1.1.sgmodule "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
-    * 🆕点击一键安装(Surge): [Cloudflare.1.1.1.1.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.1.1.1.1.sgmodule "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
-    * `模块`链接: [Cloudflare.1.1.1.1.sgmodule](../raw/main/modules/Cloudflare.1.1.1.1.sgmodule "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
+    * 🆕点击一键安装(Shadowrocket): [Cloudflare.1.1.1.1.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.1.1.1.1.sgmodule "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
+    * 🆕点击一键安装(Surge): [Cloudflare.1.1.1.1.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.1.1.1.1.sgmodule "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
+    * `模块`链接: [Cloudflare.1.1.1.1.sgmodule](../raw/main/modules/Cloudflare.1.1.1.1.sgmodule "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
   * Stash:
-    * 🆕点击一键安装: [Cloudflare.1.1.1.1.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/Cloudflare/raw/main/modules/Cloudflare.1.1.1.1.stoverride "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
-    * `覆写`链接: [Cloudflare.1.1.1.1.stoverride](../raw/main/modules/Cloudflare.1.1.1.1.stoverride "☁ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
+    * 🆕点击一键安装: [Cloudflare.1.1.1.1.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/Cloudflare/raw/main/modules/Cloudflare.1.1.1.1.stoverride "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
+    * `覆写`链接: [Cloudflare.1.1.1.1.stoverride](../raw/main/modules/Cloudflare.1.1.1.1.stoverride "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
 
 ### 🧪测试版
   * BoxJs:
