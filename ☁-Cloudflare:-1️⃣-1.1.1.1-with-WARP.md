@@ -45,13 +45,15 @@ Clash兼容性未知
     * `重写`链接: [Cloudflare.1.1.1.1.snippet](../raw/modules/snippet/Cloudflare.1.1.1.1.snippet "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
     * `任务`仓库（Task Gallery）订阅链接: [Cloudflare.Gallery.json](../raw/main/database/Cloudflare.Gallery.json "☁️ Cloudflare")
       * 包含"自定义节点测试选项"
-  * Surge(Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [Cloudflare.1.1.1.1.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.1.1.1.1.sgmodule "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
-    * 🆕点击一键安装(Surge): [Cloudflare.1.1.1.1.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.1.1.1.1.sgmodule "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
+  * Surge:
+    * 🆕点击一键安装: [Cloudflare.1.1.1.1.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.1.1.1.1.sgmodule "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
     * `模块`链接: [Cloudflare.1.1.1.1.sgmodule](../raw/main/modules/Cloudflare.1.1.1.1.sgmodule "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
   * Stash:
     * 🆕点击一键安装: [Cloudflare.1.1.1.1.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/Cloudflare/raw/main/modules/Cloudflare.1.1.1.1.stoverride "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
     * `覆写`链接: [Cloudflare.1.1.1.1.stoverride](../raw/main/modules/Cloudflare.1.1.1.1.stoverride "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
+  * Shadowrocket:
+    * 🆕点击一键安装: [Cloudflare.1.1.1.1.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.1.1.1.1.srmodule "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
+    * `模块`链接: [Cloudflare.1.1.1.1.srmodule](../raw/main/modules/Cloudflare.1.1.1.1.srmodule "☁️ Cloudflare: 1️⃣ 1.1.1.1 with WARP")
 
 ### 🧪测试版
   * BoxJs:
